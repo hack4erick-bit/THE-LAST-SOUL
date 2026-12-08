@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d18">
+    <title>THE LAST SOUL | Global Evangelism Network</title>
+    <meta name="description" content="One world. One Gospel. Every soul. A global movement committed to sharing the Gospel of Jesus Christ.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+
+<body>
+
+<div class="page-loader" id="pageLoader">
+    <div class="loader-mark">✦</div>
+    <p>THE LAST SOUL</p>
+</div>
+
+<header class="topbar">
+    <a href="#home" class="brand">
+        <span class="brand-symbol">✦</span>
+        <span class="brand-name">THE LAST <strong>SOUL.</strong>
+            <small>GLOBAL EVANGELISM NETWORK</small>
+        </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+
+    <nav class="top-nav" id="topNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#network" class="nav-link">Global Network</a>
+        <a href="#mission" class="nav-link">Our Mission</a>
+        <a href="#resources" class="nav-link">Resources</a>
+        <a href="#campaigns" class="nav-link">Campaigns</a>
+        <a href="#contact" class="nav-join">Join the Mission <span>↗</span></a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-image"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-particles"></div>
+
+        <div class="hero-content reveal">
+            <div class="eyebrow"><span></span> THE GREAT COMMISSION · OUR GENERATION</div>
+
+            <h1>UNTIL EVERY<br>SOUL <em>IS REACHED.</em></h1>
+
+            <p class="hero-description">
+                A global movement committed to taking the Gospel of Jesus Christ
+                to every nation, every community and every soul.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#mission" class="button button-gold">BE PART OF THE MISSION <span>→</span></a>
+                <a href="#network" class="button button-outline">EXPLORE THE NETWORK <span>↗</span></a>
+            </div>
+
+            <div class="hero-verse">
+                <span class="verse-line"></span>
+                <div>
+                    <p>“Go ye into all the world, and preach the gospel to every creature.”</p>
+                    <strong>MARK 16:15</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>ONE WORLD. ONE GOSPEL. EVERY SOUL.</span>
+            <a href="#network">DISCOVER THE NETWORK <span>↓</span></a>
+        </div>
+    </section>
+
+    <!-- MISSION STRIP -->
+    <section class="mission-strip" id="mission">
+        <div class="strip-heading">
+            <span class="eyebrow">01 / GLOBAL MISSION</span>
+            <h2>Every life matters.<br><em>Every soul counts.</em></h2>
+        </div>
+
+        <div class="stat">
+            <span class="stat-icon">◎</span>
+            <strong class="counter" data-target="195">0</strong>
+            <small>NATIONS IN OUR VISION</small>
+        </div>
+
+        <div class="stat">
+            <span class="stat-icon">✦</span>
+            <strong class="counter" data-target="7">0</strong>
+            <small>CONTINENTS TO REACH</small>
+        </div>
+
+        <div class="stat">
+            <span class="stat-icon">∞</span>
+            <strong class="counter" data-target="1">0</strong>
+            <small>GOSPEL · ONE MISSION</small>
+        </div>
+    </section>
+
+    <!-- GLOBAL NETWORK -->
+    <section class="network-section section-space" id="network">
+        <div class="section-heading reveal">
+            <span class="eyebrow">02 / CONNECTING THE WORLD</span>
+            <h2>A WORLD WITHOUT<br><em>BORDERS.</em></h2>
+            <p>One message. Many nations. A united mission to reach the world.</p>
+        </div>
+
+        <div class="network-layout">
+            <div class="network-photo reveal">
+                <img src="{{ url_for('static', filename='images/global-network.png') }}"
+                     alt="Global network connecting nations across the world">
+                <div class="network-photo-overlay"></div>
+
+                <div class="network-label">
+                    <span class="live-dot"></span>
+                    GLOBAL CONNECTION
+                </div>
+
+                <div class="network-photo-caption">
+                    <span>ONE WORLD</span>
+                    <h3>Connected by<br><em>the Gospel.</em></h3>
+                    <p>From one continent to another.</p>
+                </div>
+
+                <div class="network-coordinates">GLOBAL MISSION / 001</div>
+            </div>
+
+            <div class="network-info reveal">
+                <span class="eyebrow">THE MISSION HAS NO BOUNDARIES</span>
+                <h3>The Gospel has<br><em>no boundaries.</em></h3>
+                <p>
+                    From Africa to Europe, Asia to the Americas, believers can
+                    connect, pray, share the Gospel and support the work of
+                    soul winning across the world.
+                </p>
+
+                <div class="continent-list">
+                    <div><span class="continent-number">01</span><span>Africa</span><i>✦</i></div>
+                    <div><span class="continent-number">02</span><span>Europe</span><i>✦</i></div>
+                    <div><span class="continent-number">03</span><span>Asia</span><i>✦</i></div>
+                    <div><span class="continent-number">04</span><span>Americas</span><i>✦</i></div>
+                    <div><span class="continent-number">05</span><span>Oceania</span><i>✦</i></div>
+                </div>
+
+                <a href="#campaigns" class="text-link">CONNECT TO THE MISSION <span>→</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAYS TO PARTICIPATE -->
+    <section class="ways-section section-space" id="souls">
+        <div class="section-heading centered reveal">
+            <span class="eyebrow">03 / YOUR PLACE IN THE GREAT COMMISSION</span>
+            <h2>ONE MISSION. <em>MANY WAYS.</em></h2>
+            <p>Discover ways to participate in the work of reaching souls.</p>
+        </div>
+
+        <div class="feature-grid">
+
+            <a href="#network" class="feature-card reveal">
+                <div class="feature-image">
+                    <img src="{{ url_for('static', filename='images/global-network.png') }}" alt="Global evangelism network">
+                    <span class="card-number">01 / CONNECT</span>
+                </div>
+                <div class="feature-content">
+                    <h3>Global Network</h3>
+                    <p>Connect with the global mission.</p>
+                    <span class="card-link">EXPLORE <b>↗</b></span>
+                </div>
+            </a>
+
+            <a href="#prayer" class="feature-card reveal">
+                <div class="feature-image">
+                    <img src="{{ url_for('static', filename='images/prayer-room.jpg') }}" alt="Prayer and intercession">
+                    <span class="card-number">02 / INTERCEDE</span>
+                </div>
+                <div class="feature-content">
+                    <h3>Prayer Room</h3>
+                    <p>Stand in prayer for the nations.</p>
+                    <span class="card-link">ENTER <b>↗</b></span>
+                </div>
+            </a>
+
+            <a href="#library" class="feature-card reveal">
+                <div class="feature-image">
+                    <img src="{{ url_for('static', filename='images/digital-library.jpg') }}" alt="Digital Christian library">
+                    <span class="card-number">03 / GROW</span>
+                </div>
+                <div class="feature-content">
+                    <h3>Digital Library</h3>
+                    <p>Equip yourself with the Word.</p>
+                    <span class="card-link">DISCOVER <b>↗</b></span>
+                </div>
+            </a>
+
+            <a href="#live" class="feature-card reveal">
+                <div class="feature-image">
+                    <img src="{{ url_for('static', filename='images/live-tv.jpg') }}" alt="Live ministry broadcast">
+                    <span class="card-number">04 / WATCH</span>
+                </div>
+                <div class="feature-content">
+                    <h3>Live Broadcast</h3>
+                    <p>Stay connected to the message.</p>
+                    <span class="card-link">WATCH <b>↗</b></span>
+                </div>
+            </a>
+
+            <a href="#track" class="feature-card reveal">
+                <div class="feature-image">
+                    <img src="{{ url_for('static', filename='images/track-souls.jpg') }}" alt="Soul winning follow-up">
+                    <span class="card-number">05 / FOLLOW UP</span>
+                </div>
+                <div class="feature-content">
+                    <h3>Track Souls</h3>
+                    <p>Help nurture new believers.</p>
+                    <span class="card-link">GET INVOLVED <b>↗</b></span>
+                </div>
+            </a>
+
+            <a href="#campaigns" class="feature-card reveal">
+                <div class="feature-image">
+                    <img src="{{ url_for('static', filename='images/campaigns.jpg') }}" alt="Evangelism campaigns">
+                    <span class="card-number">06 / GO</span>
+                </div>
+                <div class="feature-content">
+                    <h3>Mission Campaigns</h3>
+                    <p>Take the Gospel into communities.</p>
+                    <span class="card-link">JOIN A MISSION <b>↗</b></span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- HEART OF THE MISSION -->
+    <section class="heart-section">
+        <div class="heart-image">
+            <img src="{{ url_for('static', filename='images/souls-won.jpg') }}" alt="People reached through evangelism">
+        </div>
+        <div class="heart-content reveal">
+            <span class="eyebrow">04 / THE HEART OF THE MISSION</span>
+            <h2>BECAUSE EVERY<br><em>SOUL MATTERS.</em></h2>
+            <p>
+                Behind every number is a person. Behind every person is a story.
+                Our mission is to make the message of hope in Jesus Christ
+                accessible to everyone.
+            </p>
+            <a href="#campaigns" class="button button-gold">TAKE YOUR PLACE <span>→</span></a>
+        </div>
+    </section>
+
+    <!-- RESOURCES -->
+    <section class="resources-section section-space" id="resources">
+        <div class="section-heading reveal">
+            <span class="eyebrow">05 / EQUIPPED TO REACH</span>
+            <h2>GROW IN THE <em>WORD.</em></h2>
+            <p>Resources to strengthen your faith and equip you to share the Gospel.</p>
+        </div>
+
+        <div class="resource-grid">
+
+            <a href="#messages" class="resource-card reveal" id="messages">
+                <img src="{{ url_for('static', filename='images/messages.jpg') }}" alt="Christian messages">
+                <div class="resource-overlay">
+                    <span>LISTEN & LEARN</span>
+                    <h3>Messages</h3>
+                    <p>Teaching to strengthen your faith.</p>
+                    <b>EXPLORE ↗</b>
+                </div>
+            </a>
+
+            <a href="#blog" class="resource-card reveal" id="blog">
+                <img src="{{ url_for('static', filename='images/blog.jpg') }}" alt="Christian articles and blog">
+                <div class="resource-overlay">
+                    <span>READ & REFLECT</span>
+                    <h3>Articles & Blog</h3>
+                    <p>Insights for your walk and witness.</p>
+                    <b>READ MORE ↗</b>
+                </div>
+            </a>
+
+            <a href="#tutorials" class="resource-card reveal" id="tutorials">
+                <img src="{{ url_for('static', filename='images/tutorials.jpg') }}" alt="Evangelism tutorials">
+                <div class="resource-overlay">
+                    <span>LEARN & PRACTISE</span>
+                    <h3>Tutorials</h3>
+                    <p>Practical tools for sharing the Gospel.</p>
+                    <b>START LEARNING ↗</b>
+                </div>
+            </a>
+
+            <a href="#faqs" class="resource-card reveal" id="faqs">
+                <img src="{{ url_for('static', filename='images/evangelism-faqs.jpg') }}" alt="Evangelism frequently asked questions">
+                <div class="resource-overlay">
+                    <span>FIND ANSWERS</span>
+                    <h3>Evangelism FAQs</h3>
+                    <p>Helpful answers to common questions.</p>
+                    <b>DISCOVER ↗</b>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- PRAYER -->
+    <section class="prayer-section section-space" id="prayer">
+        <div class="prayer-inner reveal">
+            <span class="eyebrow">06 / UNITED IN PRAYER</span>
+            <div class="prayer-symbol">✧</div>
+            <h2>LET THE NATIONS<br><em>HEAR HIS NAME.</em></h2>
+            <p>Prayer is part of the mission. Stand with believers around the world in prayer for the harvest.</p>
+            <a href="#contact" class="button button-outline">STAND WITH US <span>→</span></a>
+        </div>
+    </section>
+
+    <!-- LIVE -->
+    <section class="live-section section-space" id="live">
+        <div class="live-image">
+            <img src="{{ url_for('static', filename='images/homepage-hero.jpg') }}" alt="Global ministry broadcast">
+            <div class="live-play">▶</div>
+        </div>
+        <div class="live-content reveal">
+            <span class="eyebrow">07 / STAY CONNECTED</span>
+            <h2>THE MESSAGE<br>IS <em>GOING FORTH.</em></h2>
+            <p>Make room for the Gospel in your daily life. Connect with teachings, ministry broadcasts and resources.</p>
+            <a href="#messages" class="text-link">EXPLORE MESSAGES <span>→</span></a>
+        </div>
+    </section>
+
+    <!-- CAMPAIGN CALL TO ACTION -->
+    <section class="campaign-section" id="campaigns">
+        <div class="campaign-background"></div>
+        <div class="campaign-content reveal">
+            <span class="eyebrow">THE HARVEST IS READY</span>
+            <h2>WILL YOU <em>GO?</em></h2>
+            <p>Be a voice of hope. Be a light in your community. Take your place in the Great Commission.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="button button-gold">JOIN THE MISSION <span>→</span></a>
+                <a href="#prayer" class="button button-outline">PRAY WITH US <span>✧</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section section-space" id="contact">
+        <div class="contact-box reveal">
+            <span class="eyebrow">YOUR PLACE IN THE GREAT COMMISSION</span>
+            <h2>BE PART OF<br><em>THE MOVEMENT.</em></h2>
+            <p>Every believer has a place in the work of sharing the Gospel. Connect with the mission and take your next step.</p>
+            <a href="mailto:info@thelastsoul.org" class="button button-gold">CONNECT WITH US <span>↗</span></a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-brand">
+        <a href="#home" class="brand">
+            <span class="brand-symbol">✦</span>
+            <span class="brand-name">THE LAST <strong>SOUL.</strong>
+                <small>GLOBAL EVANGELISM NETWORK</small>
+            </span>
+        </a>
+        <p>One world. One Gospel. Every soul.</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#network">Network</a>
+        <a href="#prayer">Prayer</a>
+        <a href="#campaigns">Campaigns</a>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> THE LAST SOUL.</span>
+        <span>BUILT FOR THE GREAT COMMISSION.</span>
+        <a href="#home">BACK TO TOP ↑</a>
+    </div>
+</footer>
+
+</body>
+</html>
